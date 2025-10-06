@@ -1,0 +1,354 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #dce0ec;
+    align-items: flex-start;
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.main-container {
+    background-color: white;
+    width: 150vh;
+    height:85vh;
+    border-radius: 22px;
+    display: flex;
+    margin-top: 50px;
+    flex-direction: row;
+    gap: 20px;
+}
+.section-1 {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding-top: 15px;
+}
+.profile-container {
+    display:flex;
+    align-items:center;
+    gap: 10px;
+    font-size:20px;
+    font-weight:bold;
+    font-style: italic;
+    align-self: flex-start; 
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+.profile-container span {
+    font-family: 'poppins';
+}
+.profile-photo {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: 2px; 
+}
+.profile-photo img {
+    border-radius: 100%;
+}
+.profile-photo h5 {
+    font-size: 14px;
+    margin: 0;
+    padding-top: 8px;
+}
+.profile-photo h6 {
+    font-size: 14px;
+    color: gray;
+    margin: 2px 0 5px 0;
+}
+.below-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 5px;
+}
+.content {
+    text-align: center;
+}
+.number {
+    font-weight: bold;
+    font-size: 14px;
+}
+.label {
+    font-size: 14px;
+    color: gray;
+}
+.line {
+    font-weight: bold;
+    color: gray;
+}
+.profile-name {
+    width: 100%;
+    padding-left: 20px;
+    margin-top: 5px;
+}
+.profile-name h4 {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 2px 0;
+}
+.profile-name p {
+    font-size: 14px;
+    color: gray;
+    margin: 0 0 10px 0;
+}
+.p1 {
+    padding-left:33px;
+    padding-top: 3px;
+}
+.story-highlights {
+  margin-top: 0px;
+  padding-top: 0px;
+}
+.story-highlights h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  margin-top: 0px;
+  padding-left:12px;
+}
+.highlights-container {
+  display: flex;
+  gap: 15px;
+}
+.highlight {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.highlight img {
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+  object-fit: cover;
+  border: 2px solid #ccc;
+  margin-bottom: 5px;
+  transition: transform 0.2s;
+}
+.highlight img:hover {
+  transform: scale(1.1);
+  border-color: #999;
+}
+.highlight p {
+  font-size: 12px;
+  margin: 0;
+}
+.vertical-side-menu-wrap {
+  margin-top: 15px;
+  padding-left: 12px; 
+  align-self: flex-start;
+}
+.vertical-side-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.vsm-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0 8px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 16px;
+  font-weight: bold;
+}
+.vsm-item:hover {
+  background: #f2f2f2;
+}
+.vsm-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #444;
+  padding-left: 25px;
+}
+.vsm-label {
+  font-family: Arial, sans-serif;
+}
+.section-2 {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+.stories {
+    background-color:#f6f6f6;
+    width: 950px;
+    height:78vh;
+    border-radius: 20px;
+    display:flex;
+    flex-direction: column;
+    margin-top:17px;
+    padding: 15px;
+    gap: 15px;
+    margin-right:12px;
+
+}
+.stories-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    gap: 12px;
+    padding-right: 15px;  
+}
+.stories-topbar .search-bar {
+    width: 200px;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 15px;
+    padding: 5px 10px;
+    gap: 5px; 
+}
+.stories-topbar .search-bar svg {
+    color: gray;
+}
+.stories-topbar .search-bar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    background: transparent;
+}
+.stories-topbar .right-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.stories-topbar .right-actions svg {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    color: #444;
+    transition: color 0.2s;
+}
+.stories-topbar .right-actions svg:hover {
+    color: #000;
+}
+.create-post-btn {
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.5s, transform 0.2s;
+}
+.create-post-btn:hover {
+    background: linear-gradient(45deg, #d62976, #feda75, #fa7e1e);
+    transform: scale(1.05);
+}
+/* Stories Section */
+.stories-section {
+    margin-top: 20px;
+}
+.stories-section h4 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+.stories-profiles {
+    display: flex;
+    justify-content: space-between; 
+    overflow-x: auto; 
+    padding-bottom: 10px;
+}
+.story-profile {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.story-profile img {
+    max-width: 60px; 
+    height: 60px;
+    border-radius: 50%; 
+    border: 2px solid #ccc;
+    object-fit: cover;
+    transition: transform 0.2s, border-color 0.2s;
+}
+.story-profile img:hover {
+    transform: scale(1.1);
+    border-color: #999;
+}
+.story-profile p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+.feeds h1{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.feed{
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
+    gap: 20px 10px;
+    margin-left:15px;
+    margin-top:12px;
+}
+.post{
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: white;
+}
+.post img{
+    width: 100%;
+    border-radius: 20px;
+
+}
+.detail{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.pofile-1{
+    display: flex;
+    font-size: 10px;
+    color: gray;
+    align-items: center;
+    column-gap: 10px;
+}
+.pofile-1 img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.p-para span{
+    color: black;
+    font-weight:bold;
+}
+.svg-post{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-inline: 10px;
+}
+#para-image{
+    display:flex;
+    font-size: 13px;
+    margin-left: 10px;
+    margin-block: 2px;
+}
+#para-image img{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+#para-image span{
+    font-weight: bold;
+}
+h1{
+    margin-top: 2px;
+}
